@@ -1,16 +1,12 @@
 class Memory:
     def __init__(self):
-        # Vole makinesi icin 256 hucreli bellek olusturuyoruz
         self.bellek = [0] * 256
-        # Son durumda degisen hucreleri bulmak icin ilk halini sakliyoruz
         self.baslangic_bellegi = [0] * 256
 
     def oku(self, adres):
-        # Adres 0-255 sinirini asarsa basa sarmasi icin & 0xFF kullaniyoruz
         return self.bellek[adres & 0xFF]
 
     def yaz(self, adres, deger):
-        # Degeri 1 bayt (8 bit) olarak bellege kaydediyoruz
         self.bellek[adres & 0xFF] = deger & 0xFF
 
     def dosya_oku(self, dosya_adi):
