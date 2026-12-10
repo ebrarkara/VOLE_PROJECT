@@ -19,8 +19,7 @@ def topla(sayi1, sayi2):
 
     isaret1, us1, mantis1 = parcala(sayi1)
     isaret2, us2, mantis2 = parcala(sayi2)
-
-    m1 = mantis1 * 256
+m1 = mantis1 * 256
     m2 = mantis2 * 256
 
     while us1 < us2:
@@ -59,7 +58,10 @@ def topla(sayi1, sayi2):
     if toplam < 8 * 256:
         return 0
 
+
     # Sinir kontrolleri
+
+
     if ortak_us > 3:
         return "OVERFLOW"
     if ortak_us < -4:
